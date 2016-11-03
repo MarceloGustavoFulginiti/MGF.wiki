@@ -1,5 +1,5 @@
 # _**Multi Gadgets Framework**_
-### (Open Source License mode is not decided yet, all rights are reserved).
+### (Open Source License mode is not decided yet, all rights are reserved)
 
 This project is a Framework composed by several projects posted here, as the following:
 
